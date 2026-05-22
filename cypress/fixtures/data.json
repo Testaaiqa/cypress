@@ -1,0 +1,5 @@
+{
+  "url_front": "http://localhost:3000/",
+  "email": "hello@cypress.io",
+  "body": "Fixtures are a great way to mock data for responses to routes"
+}
